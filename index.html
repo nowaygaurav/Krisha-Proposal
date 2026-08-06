@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KRISHA KAPUR × GAURAV — CONTENT PROPOSAL</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Syne:wght@700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lime:#D9FF3D; --magenta:#FF2E7E; --violet:#6B3BFF; --cyan:#3DE8FF;
+  --ink:#0B0B0B; --cream:#FFF6E5;
+  --display:"Anton",Impact,sans-serif;
+  --wide:"Syne",sans-serif;
+  --body:-apple-system,"Helvetica Neue",Helvetica,Arial,"Segoe UI",sans-serif;
+  --mono:"Space Mono",monospace;
+  --edge:3px solid var(--ink);
+  --pop:8px 8px 0 var(--ink);
+  --pop-sm:5px 5px 0 var(--ink);
+  --gut:clamp(28px,4vw,44px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);
+     font-size:17px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;
+  opacity:.28;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.narrow{max-width:840px}
+
+/* ---- FILL-IN MARKERS: every blank you must complete renders as a visible highlight ---- */
+.fill{background:var(--lime);color:var(--ink);border:2px dashed var(--ink);
+      padding:1px 7px;font-family:var(--mono);font-size:.82em;font-weight:700;
+      text-transform:none;letter-spacing:0;display:inline-block;line-height:1.4}
+.s-lime .fill,.s-cream .fill{background:#fff}
+/* Editor-only banner. It deletes itself once CONFIG below is complete. */
+#todo{background:var(--magenta);color:#fff;border-bottom:var(--edge);padding:16px 28px;
+      font-family:var(--mono);font-size:.78rem;line-height:1.75;position:relative;z-index:950}
+#todo b{font-family:var(--wide);font-weight:800;font-size:.95rem;letter-spacing:.02em;
+        display:block;margin-bottom:6px;text-transform:uppercase}
+#todo code{background:rgba(0,0,0,.35);padding:1px 6px}
+@media print{#todo{display:none}}
+
+/* ---- TYPE ---- */
+h1,h2,h3{margin:0;text-transform:uppercase}
+/* Anton's caps are taller than its em box, so a line-height under ~.95 makes
+   consecutive lines physically collide. .95 still reads as tight display type. */
+h1{font-family:var(--display);font-size:clamp(2.6rem,8.6vw,7.6rem);line-height:.95;letter-spacing:-.02em}
+h2{font-family:var(--display);font-size:clamp(1.95rem,5.6vw,4.4rem);line-height:.95;letter-spacing:-.015em}
+/* the stroke extends outward, so stroked lines need a touch more room */
+h1 .outline,h2 .outline{display:inline-block;margin-top:.04em}
+h3{font-family:var(--wide);font-weight:800;font-size:clamp(1.02rem,2vw,1.32rem);line-height:1.18;letter-spacing:-.01em}
+p{margin:0 0 1.05em}
+.lede{font-size:clamp(1.04rem,2vw,1.28rem);line-height:1.5;max-width:52ch;font-weight:500}
+.tag{font-family:var(--mono);font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.outline{-webkit-text-stroke:2px var(--ink);color:transparent;paint-order:stroke fill}
+mark{background:var(--lime);color:var(--ink);padding:0 .1em;box-decoration-break:clone}
+.mark-pink{background:var(--magenta);color:var(--cream);padding:0 .1em}
+a{color:inherit}
+
+/* ---- CONSISTENT SECTION RHYTHM (fixes the unevenness) ---- */
+section{padding:clamp(58px,8vw,104px) 0;position:relative}
+.s-lime{background:var(--lime)}
+.s-ink{background:var(--ink);color:var(--cream)}
+.s-pink{background:var(--magenta);color:var(--cream)}
+.s-violet{background:var(--violet);color:var(--cream)}
+.s-cyan{background:var(--cyan)}
+.s-cream{background:var(--cream)}
+.s-ink .outline,.s-pink .outline,.s-violet .outline{-webkit-text-stroke-color:var(--cream)}
+.s-ink .tag,.s-violet .tag{color:var(--lime)}
+.sechead{margin-bottom:var(--gut)}
+.sechead .tag{display:block;margin-bottom:14px}
+.sechead h2{margin-bottom:16px}
+.sechead .lede{margin:0}
+.blk{margin-top:var(--gut)}
+
+/* ---- NAV ---- */
+nav{position:sticky;top:0;z-index:900;background:var(--ink);color:var(--cream);border-bottom:var(--edge)}
+nav .in{max-width:1180px;margin:0 auto;padding:12px 28px;display:flex;
+        justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+nav .tag{color:var(--lime)}
+nav a{text-decoration:none;border-bottom:2px solid var(--magenta);color:var(--cream)}
+
+/* ---- HERO ---- */
+.hero{padding-bottom:0}
+.hero h1{margin:16px 0 24px}
+.hstats{display:flex;flex-wrap:wrap;margin-top:44px;border-top:var(--edge)}
+.hstat{flex:1 1 180px;padding:20px 22px 24px;border-right:var(--edge)}
+.hstat:last-child{border-right:none}
+/* below ~760px a 4-up row wraps 3+1 and leaves a dangling border. Force a clean 2x2. */
+@media(max-width:760px){
+  .hstats{display:grid;grid-template-columns:1fr 1fr}
+  .hstat{border-right:var(--edge);border-bottom:var(--edge)}
+  .hstat:nth-child(2n){border-right:none}
+  .hstat:nth-last-child(-n+2){border-bottom:none}
+}
+@media(max-width:380px){
+  .hstats{grid-template-columns:1fr}
+  .hstat{border-right:none!important;border-bottom:var(--edge)!important}
+  .hstat:last-child{border-bottom:none!important}
+}
+.hstat .v{font-family:var(--display);font-size:clamp(2rem,4.6vw,3.2rem);line-height:.9}
+.hstat .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;margin-top:7px;opacity:1}
+
+/* ---- STICKERS ---- */
+.sticker{display:inline-block;background:var(--ink);color:var(--lime);font-family:var(--wide);
+  font-weight:800;text-transform:uppercase;font-size:.8rem;padding:9px 15px;
+  border:var(--edge);box-shadow:var(--pop-sm)}
+.sticker.pink{background:var(--magenta);color:var(--cream)}
+.sticker.cream{background:var(--cream);color:var(--ink)}
+.sticker.violet{background:var(--violet);color:var(--cream)}
+.rot-l{transform:rotate(-3deg)} .rot-r{transform:rotate(2.5deg)} .rot-l2{transform:rotate(-1.2deg)}
+.stickers{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+
+/* ---- MARQUEE ---- */
+.marquee{background:var(--ink);color:var(--lime);border-top:var(--edge);border-bottom:var(--edge);
+  overflow:hidden;padding:13px 0;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:slide 28s linear infinite;will-change:transform}
+.marquee span{font-family:var(--display);font-size:clamp(1.25rem,3vw,2.05rem);
+  text-transform:uppercase;padding-right:32px}
+.marquee .dot{color:var(--magenta)}
+.marquee.pink{background:var(--magenta);color:var(--cream)}
+.marquee.pink .dot{color:var(--lime)}
+.marquee.rev .track{animation-direction:reverse;animation-duration:34s}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---- CARDS ---- */
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(252px,1fr))}
+.card{background:var(--cream);color:var(--ink);border:var(--edge);box-shadow:var(--pop);padding:24px 22px}
+.card .n{font-family:var(--mono);font-weight:700;font-size:.7rem;letter-spacing:.17em;
+         color:var(--magenta);margin-bottom:11px}
+.card h3{margin-bottom:8px}
+.card p{margin:0;font-size:.95rem;line-height:1.5}
+.card.lime{background:var(--lime)} .card.cyan{background:var(--cyan)}
+.card.pink{background:var(--magenta);color:var(--cream)}
+.card.pink .n{color:var(--lime)}
+.card.violet{background:var(--violet);color:var(--cream)}
+.card.violet .n{color:var(--lime)}
+
+/* ---- LANES (accordion) ---- */
+.lane{border:var(--edge);background:var(--cream);color:var(--ink);
+      box-shadow:var(--pop);margin-bottom:20px;overflow:hidden}
+.lane .head{display:flex;align-items:center;gap:18px;padding:20px 22px;cursor:pointer;
+  width:100%;background:none;border:0;font:inherit;color:inherit;text-align:left}
+.lane .head:hover,.lane[data-open="true"] .head{background:var(--lime)}
+.lane .qty{font-family:var(--display);font-size:clamp(2.2rem,5vw,3.2rem);line-height:.85;flex:none}
+.lane .ttl{flex:1}
+.lane .job{font-family:var(--mono);font-size:.73rem;letter-spacing:.07em;opacity:.9;margin-top:6px;text-transform:uppercase}
+.lane .chev{font-family:var(--display);font-size:1.8rem;line-height:1;flex:none;
+  transition:transform .3s cubic-bezier(.2,.9,.2,1)}
+.lane[data-open="true"] .chev{transform:rotate(45deg)}
+.lane .body{max-height:0;overflow:hidden;transition:max-height .42s cubic-bezier(.2,.9,.2,1)}
+.lane .body-in{padding:20px 22px 24px;border-top:var(--edge)}
+.lane .body-in p{font-size:.98rem;max-width:64ch}
+.lane .body-in ul{margin:0 0 14px;padding-left:20px;font-size:.95rem}
+.lane .body-in li{margin-bottom:6px}
+.judge{font-family:var(--mono);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;
+  background:var(--ink);color:var(--lime);display:inline-block;padding:7px 12px;margin-top:4px}
+
+/* ---- NEVER LIST ---- */
+.nevers{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:0;
+  border:var(--edge);box-shadow:var(--pop);background:var(--cream);color:var(--ink)}
+.never{padding:20px 22px;border-right:var(--edge);border-bottom:var(--edge);
+  display:flex;gap:13px;align-items:flex-start}
+.never .x{font-family:var(--display);font-size:1.5rem;line-height:.9;color:var(--magenta);flex:none}
+.never .t{font-weight:600;font-size:.97rem;line-height:1.35}
+.never .s{font-size:.85rem;opacity:.72;margin-top:3px;font-weight:400}
+
+/* ---- SPLIT ---- */
+.split{display:grid;grid-template-columns:1fr 1fr;border:var(--edge);box-shadow:var(--pop)}
+.split>div{padding:28px 24px}
+.split .yours{background:var(--lime);color:var(--ink);border-right:var(--edge)}
+.split .mine{background:var(--ink);color:var(--cream)}
+.split .cnt{font-family:var(--display);font-size:clamp(2.3rem,6vw,4rem);line-height:.85;margin:10px 0 16px}
+.split ul{list-style:none;padding:0;margin:0}
+.split li{padding:9px 0 9px 25px;position:relative;font-size:.95rem;border-top:2px solid currentColor}
+.split li:first-child{border-top:none}
+.split li::before{content:"→";position:absolute;left:0;font-family:var(--mono);font-weight:700}
+.split .mine li{border-color:rgba(255,246,229,.2)}
+.split .mine li::before{color:var(--magenta)}
+@media(max-width:720px){.split{grid-template-columns:1fr}
+  .split .yours{border-right:none;border-bottom:var(--edge)}}
+
+/* ---- WEEK ---- */
+.week{display:grid;grid-template-columns:repeat(auto-fit,minmax(206px,1fr));
+  border:var(--edge);box-shadow:var(--pop);background:var(--cream);color:var(--ink)}
+.wstep{padding:22px 20px;border-right:var(--edge)}
+.wstep:last-child{border-right:none}
+.wstep.her{background:var(--lime)}
+.wstep .when{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
+  background:var(--ink);color:var(--lime);display:inline-block;padding:5px 9px;margin-bottom:13px}
+.wstep h3{font-size:1.02rem;margin-bottom:6px}
+.wstep p{font-size:.9rem;margin:0}
+.wstep .who{font-family:var(--wide);font-weight:800;font-size:.7rem;letter-spacing:.1em;
+  text-transform:uppercase;margin-top:13px;padding-top:9px;border-top:2px solid var(--ink)}
+@media(max-width:700px){.wstep{border-right:none;border-bottom:var(--edge)}
+  .wstep:last-child{border-bottom:none}}
+
+/* ---- TIMELINE ---- */
+.tl{list-style:none;padding:0;margin:0;border-top:var(--edge)}
+.tl li{display:grid;grid-template-columns:132px 1fr;gap:20px;padding:18px 0;
+  border-bottom:var(--edge);align-items:baseline}
+.tl .w{font-family:var(--display);font-size:1.45rem;text-transform:uppercase;line-height:1}
+.tl .t{font-size:.98rem}
+@media(max-width:600px){.tl li{grid-template-columns:1fr;gap:5px}}
+
+/* ---- PRICE ---- */
+.pricebox{border:var(--edge);box-shadow:var(--pop);background:var(--lime);color:var(--ink);
+  padding:clamp(26px,4.5vw,42px)}
+.pricetop{display:flex;flex-wrap:wrap;gap:30px;align-items:flex-end;justify-content:space-between}
+.fig{font-family:var(--display);font-size:clamp(3.2rem,11vw,7.6rem);line-height:.8;letter-spacing:-.03em}
+.fig .per{font-family:var(--mono);font-size:.85rem;letter-spacing:.13em;display:block;
+  margin-top:13px;text-transform:uppercase}
+.plus{background:var(--ink);color:var(--lime);border:var(--edge);box-shadow:var(--pop-sm);
+  padding:17px 20px;max-width:320px}
+.plus .l1{font-family:var(--display);font-size:1.9rem;line-height:.95}
+.plus .l2{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+  margin-top:8px;color:var(--cream)}
+.incl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  margin-top:34px;border-top:var(--edge)}
+.incl div{padding:16px 18px 16px 0;border-right:var(--edge)}
+.incl div:last-child{border-right:none}
+.incl .h{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
+  margin-bottom:10px;opacity:1}
+.incl ul{list-style:none;padding:0;margin:0;font-size:.91rem}
+.incl li{padding:4px 0 4px 16px;position:relative}
+.incl li::before{content:"✦";position:absolute;left:0;font-size:.66rem;top:.55em}
+@media(max-width:720px){.incl div{border-right:none;padding-right:18px;
+  border-bottom:2px solid var(--ink)}.incl div:last-child{border-bottom:none}}
+.terms{margin-top:26px;font-family:var(--body);font-size:.9rem;letter-spacing:0;
+  line-height:1.8;font-weight:500}
+
+/* ---- GUARANTEES ---- */
+.gtee{border:var(--edge);box-shadow:var(--pop);padding:26px 24px;background:var(--cream);color:var(--ink)}
+.gtee .num{font-family:var(--display);font-size:2.4rem;line-height:.85;color:var(--magenta);margin-bottom:10px}
+.gtee h3{margin-bottom:10px}
+.gtee p{margin:0;font-size:.96rem}
+
+/* ---- REFERENCES ---- */
+.refhead{font-family:var(--wide);font-weight:800;text-transform:uppercase;font-size:.92rem;
+  background:var(--ink);color:var(--lime);display:inline-block;padding:8px 14px;margin:0 0 16px}
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(326px,1fr));gap:20px;
+  margin-bottom:var(--gut)}
+.igcard{border:var(--edge);box-shadow:var(--pop-sm);background:#fff;overflow:hidden;
+  display:flex;flex-direction:column}
+.igcard iframe{width:100%;height:620px;border:0;display:block;background:#fff}
+.igcard .cap{border-top:var(--edge);background:var(--lime);padding:13px 15px;
+  font-family:var(--body);font-size:.86rem;letter-spacing:0;line-height:1.5;color:var(--ink)}
+.igcard .cap b{font-family:var(--wide);font-weight:800;font-size:.79rem;letter-spacing:0;
+  text-transform:none;display:block;margin-bottom:3px}
+.igcard .cap a{text-decoration:underline}
+@media(max-width:400px){.igcard iframe{height:560px}}
+
+/* ---- DETAILS TABLE ---- */
+.dl{border-top:var(--edge)}
+.dl .row{display:grid;grid-template-columns:210px 1fr;gap:22px;padding:18px 0;border-bottom:var(--edge)}
+.dl dt{font-family:var(--wide);font-weight:800;text-transform:uppercase;font-size:.85rem;letter-spacing:.02em}
+.dl dd{margin:0;font-size:.96rem}
+@media(max-width:640px){.dl .row{grid-template-columns:1fr;gap:6px}}
+
+/* ---- FAQ ---- */
+details{border-bottom:var(--edge)}
+details:first-of-type{border-top:var(--edge)}
+summary{cursor:pointer;list-style:none;padding:21px 0;display:flex;gap:18px;
+  align-items:center;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary .q{font-family:var(--wide);font-weight:800;font-size:clamp(.98rem,2vw,1.24rem);
+  text-transform:uppercase;line-height:1.2}
+summary .pm{font-family:var(--display);font-size:1.6rem;line-height:1;flex:none;color:var(--magenta)}
+details[open] summary .pm{transform:rotate(45deg)}
+details p{margin:0 0 22px;max-width:70ch;font-size:.97rem}
+
+/* ---- CLOSE ---- */
+.cta{display:inline-block;background:var(--ink);color:var(--lime);font-family:var(--display);
+  font-size:clamp(1.3rem,3.6vw,2.2rem);text-transform:uppercase;text-decoration:none;
+  padding:19px 32px;border:var(--edge);box-shadow:var(--pop);
+  transition:transform .14s ease,box-shadow .14s ease}
+.cta:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink)}
+.cta2{font-family:var(--mono);font-size:.78rem;letter-spacing:.11em;text-transform:uppercase;
+  border-bottom:3px solid var(--magenta);text-decoration:none;padding-bottom:3px}
+.ctarow{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.nextsteps{list-style:none;padding:0;margin:0;counter-reset:ns}
+.nextsteps li{counter-increment:ns;position:relative;padding:12px 0 12px 46px;
+  border-bottom:2px solid rgba(11,11,11,.18);font-size:.98rem}
+.nextsteps li:last-child{border-bottom:none}
+.nextsteps li::before{content:counter(ns);position:absolute;left:0;top:10px;
+  font-family:var(--display);font-size:1.5rem;line-height:1;color:var(--magenta)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(212px,1fr));
+  border:var(--edge);box-shadow:var(--pop);background:var(--cream);color:var(--ink);margin-top:var(--gut)}
+.contact div{padding:19px 20px;border-right:var(--edge)}
+.contact div:last-child{border-right:none}
+.contact .h{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;
+  text-transform:uppercase;opacity:1;margin-bottom:8px}
+.contact .v{font-weight:600;font-size:.96rem;word-break:break-word}
+.contact .v a{text-decoration:underline}
+@media(max-width:640px){.contact div{border-right:none;border-bottom:var(--edge)}
+  .contact div:last-child{border-bottom:none}}
+
+footer{background:var(--ink);color:var(--cream);padding:40px 0 56px;border-top:var(--edge)}
+footer .tag{color:var(--lime)}
+
+/* ---- REVEAL ---- */
+.rise{opacity:0;transform:translateY(24px);
+  transition:opacity .6s cubic-bezier(.2,.9,.2,1),transform .6s cubic-bezier(.2,.9,.2,1)}
+.rise.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .rise{opacity:1;transform:none;transition:none}
+  .marquee .track{animation:none}html{scroll-behavior:auto}}
+@media print{
+  body::after{display:none}.rise{opacity:1!important;transform:none!important}
+  nav,.marquee{position:static}.lane .body{max-height:none!important}
+  section{padding:26px 0;break-inside:avoid}.igcard iframe{height:300px}}
+</style>
+</head>
+<body>
+
+<div id="todo"></div>
+
+<script>
+/* ══════════════════════════════════════════════════════════════════════
+   FILL THIS IN — IT IS THE ONLY PLACE YOU NEED TO EDIT.
+   Every value below appears in several places on the page. Set it once
+   here and it updates everywhere, so nothing can end up inconsistent.
+   Leave a value as "" and it stays a visible yellow blank on the page.
+   The pink banner at the top disappears when nothing is left blank.
+   ══════════════════════════════════════════════════════════════════════ */
+var CONFIG = {
+  senderName:  "Gaurav Sharma",   // e.g. "Gaurav Sharma"  — appears in hero, contact block, footer
+  senderRole:  "Content Strategist",   // one line of credibility, e.g. "Video & Content, Formester"
+  email:       "gauravsharma.del09@gmail.com",   // the address she replies to — ALSO powers both CTA buttons
+  whatsapp:    "+91 88823 27198",   // e.g. "+91 98xxx xxxxx"  — leave "" to hide the WhatsApp box
+  instagram:   "@nowaygaurav",   // YOUR handle, e.g. "@gauravsharma"
+  proposalDate:"6 August 2026",   // e.g. "August 2026"
+  validUntil:  "",   // optional — leave "" and both validity lines vanish
+  ispName:     "ISB Mohali",   // full name of the institute, e.g. "Indian School of ___"
+  city:        "Delhi",   // e.g. "Delhi" — used in the "not included: travel outside X" line
+  sessionMode: "on a call",   // "in person" or "on a call"
+  approvalCh:  "WhatsApp",   // where approvals happen, e.g. "WhatsApp"
+  approvalSLA: "24 hours",   // e.g. "24 hours"
+  paymentWhen: "in advance",   // "in advance" or "in arrears"
+  paymentHow:  "UPI or bank transfer",   // e.g. "UPI or bank transfer"
+  team:        "Just me. You deal with one person, always.",   // "Just me." or name anyone else involved
+
+  /* --- Section 07, WHY ME. This is the only place that answers "can he
+         actually do this?" Real numbers only — she can check. --- */
+  proof1n: "61.5K", proof1l: "combined following on accounts I make content for",   // e.g. "28"    / "videos a month I ship in-house"
+  proof2n: "~90", proof2l: "pieces I ship every month, across accounts",   // e.g. "300+"  / "short-form videos made"
+  proof3n: "3", proof3l: "creator & brand accounts I run content for",   // e.g. "3"     / "years doing this professionally"
+  proofPara: "I’m a content strategist at Formester, where I run the whole video operation across three fixed content pillars, produced on a calendar. Alongside that I publish daily for @relatable.office, @realkushdesai and @themaskwithabhiveer — around 90 pieces a month in total. This proposal is that same system, pointed at your account.",              // 2-3 sentences: what you do, where, the system you run
+  proofLink: "unused"         // work links are hardcoded in section 07 now
+};
+</script>
+
+<nav><div class="in">
+  <div class="tag">KRISHA&nbsp;KAPUR ✦ <a href="https://www.instagram.com/krisha.hehe/" target="_blank" rel="noopener">@krisha.hehe</a></div>
+  <div class="tag"><a href="#price">THE&nbsp;NUMBER ↓</a></div>
+</div></nav>
+
+<main>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="s-lime hero">
+  <div class="wrap">
+    <div class="tag">Content proposal · <span class="fill" data-cfg="proposalDate">MONTH YEAR</span> · prepared for Krisha Kapur by <span class="fill" data-cfg="senderName">YOUR FULL NAME</span></div>
+    <h1>YOU BARELY<br>HAVE TO BE<br>ON CAMERA.</h1>
+    <p class="lede">Twelve pieces of content a month. Sixty minutes of your time a week. Camera time only when <i>you</i> feel like it — and I turn 80,000 followers into <mark class="mark-pink">a reputation you can actually use.</mark></p>
+    <div class="stickers">
+      <span class="sticker rot-l">12 POSTS / MONTH</span>
+      <span class="sticker pink rot-r">60 MIN OF YOUR TIME</span>
+      <span class="sticker cream rot-l2">CAMERA ONLY IF YOU WANT</span>
+      <span class="sticker violet rot-r">FULL ACCOUNT RUN FOR YOU</span>
+    </div>
+    <div class="hstats">
+      <div class="hstat"><div class="v" id="cnt">79.9K</div><div class="k">Followers you already built</div></div>
+      <div class="hstat"><div class="v">12</div><div class="k">Pieces every month</div></div>
+      <div class="hstat"><div class="v">60<span style="font-size:.5em">MIN</span></div><div class="k">Your weekly commitment</div></div>
+      <div class="hstat"><div class="v">0</div><div class="k">Times you're required on camera</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee"><div class="track">
+  <span>NO FORCED CAMERA TIME <b class="dot">✦</b> NO SCRIPTS TO LEARN <b class="dot">✦</b> NO EDITING <b class="dot">✦</b> NO CAPTIONS <b class="dot">✦</b> NO TREND HUNTING <b class="dot">✦</b> </span>
+  <span>NO FORCED CAMERA TIME <b class="dot">✦</b> NO SCRIPTS TO LEARN <b class="dot">✦</b> NO EDITING <b class="dot">✦</b> NO CAPTIONS <b class="dot">✦</b> NO TREND HUNTING <b class="dot">✦</b> </span>
+</div></div>
+
+<!-- ═══════════ 01 WHERE YOU ARE ═══════════ -->
+<section class="s-ink">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">01 — WHERE YOU ACTUALLY ARE</span>
+      <h2>THREE THINGS<br>I NOTICED.</h2>
+      <p class="lede">If any of this is wrong, tell me and everything after it changes.</p>
+    </div>
+    <div class="grid g3 rise">
+      <div class="card lime">
+        <div class="n">01 / WHAT'S WORKING</div>
+        <h3>You already built the hard part</h3>
+        <p>Nearly 80,000 people. Most brands spend years and lakhs to reach that and never get there. That audience is a distribution channel most people would kill for — and right now it isn't pointed at anything in particular.</p>
+      </div>
+      <div class="card pink">
+        <div class="n">02 / WHAT'S IN THE WAY</div>
+        <h3>You can do camera — you just don't want to live there</h3>
+        <p>You've done it, so I know you can. You just don't want it to be the whole job — and you shouldn't have to force it, because forced-camera content reads as forced. So the format bends around you. Camera is a choice you make each week, never a requirement.</p>
+      </div>
+      <div class="card cyan">
+        <div class="n">03 / WHAT'S UNUSED</div>
+        <h3>Nobody knows the best part</h3>
+        <p>Cars24. Then MediaWorkx PR. Now <span data-cfg="ispName">ISB Mohali</span> — one of India's top business schools — where you also run the marketing club. That's a real marketing career with real campaigns behind it, and almost none of it is anywhere on your feed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 02 THE IDEA ═══════════ -->
+<section class="s-pink">
+  <div class="wrap narrow" style="text-align:center">
+    <div class="sechead rise">
+      <span class="tag">02 — THE IDEA</span>
+      <h2>EVERYONE ELSE POSTS<br>OPINIONS.<br><span class="outline">YOU POST RECEIPTS.</span></h2>
+    </div>
+    <div class="rise">
+      <p class="lede" style="max-width:50ch;margin:0 auto 1.05em;font-size:1.18rem">
+        There are thousands of students posting marketing tips they read somewhere. Almost none
+        of them are actually running campaigns.
+      </p>
+      <p class="lede" style="max-width:50ch;margin:0 auto;font-size:1.18rem">
+        <b>You've done the job.</b> Cars24, then PR, now ISB. The campaign that worked and the
+        reason it actually worked. The pitch that landed. The launch that underdelivered and what
+        you'd change. That's proof, not opinion — and proof can't be argued with.
+      </p>
+      <div class="stickers rise" style="justify-content:center">
+        <span class="sticker cream rot-l">REACH × 4</span>
+        <span class="sticker rot-r">AUTHORITY × 4</span>
+        <span class="sticker cream rot-l2">RECEIPTS × 4</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 03 THE THREE LANES ═══════════ -->
+<section class="s-cream">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">03 — THE TWELVE, BY JOB</span>
+      <h2>THREE LANES.<br>THREE DIFFERENT JOBS.</h2>
+      <p class="lede">Most people judge every post by likes. That's how you end up killing the posts that were actually working. Each lane below gets judged on its own job.</p>
+    </div>
+
+    <div class="lane rise" data-open="true">
+      <button class="head" type="button">
+        <span class="qty">04</span>
+        <span class="ttl"><h3>REACH — TRENDS &amp; WEEK-IN-A-NUTSHELL</h3>
+        <span class="job">Job: keep the pipe alive</span></span>
+        <span class="chev">+</span>
+      </button>
+      <div class="body"><div class="body-in">
+        <p>The lane that already works for you. Trend reels and slice-of-week vlogs, carried by text on screen and the right audio — <b>no talking required.</b> Your face only if you feel like it; several of the references don't show a face at all.</p>
+        <ul>
+          <li>I find the trend, the audio and the exact shot list. You never open Explore looking for ideas.</li>
+          <li>You send me raw phone clips whenever something happens. Shaky and badly lit is the aesthetic, not a problem.</li>
+          <li>I cut, caption, grade and post.</li>
+        </ul>
+        <span class="judge">JUDGED ON: VIEWS &amp; NEW FOLLOWERS — NOTHING ELSE</span>
+      </div></div>
+    </div>
+
+    <div class="lane rise">
+      <button class="head" type="button">
+        <span class="qty">04</span>
+        <span class="ttl"><h3>AUTHORITY — CAROUSELS</h3>
+        <span class="job">Job: change what you're known for</span></span>
+        <span class="chev">+</span>
+      </button>
+      <div class="body"><div class="body-in">
+        <p>One designed carousel a week, written to be <b>saved and sent</b> rather than liked. Marketing thinking, but delivered the way you'd actually talk — personal, first-person, specific. Not a lecture.</p>
+        <ul>
+          <li>Every cover carries the same quiet credential line: <i>Ex-Cars24 · Ex-MediaWorkx PR · Now at <span data-cfg="ispName">ISB Mohali</span></i>. Most people never read a caption. Everyone reads the cover — and &ldquo;ex-Cars24&rdquo; lands instantly in India.</li>
+          <li>Written from what you tell me in our weekly hour — so it's your thinking, not generic advice.</li>
+          <li>No camera at all. This lane is pure writing and design.</li>
+        </ul>
+        <span class="judge">JUDGED ON: SAVES, SHARES &amp; DMS — NOT LIKES</span>
+      </div></div>
+    </div>
+
+    <div class="lane rise">
+      <button class="head" type="button">
+        <span class="qty">04</span>
+        <span class="ttl"><h3>RECEIPTS — YOUR REAL WORK, SHOWN</h3>
+        <span class="job">Job: make the authority believable</span></span>
+        <span class="chev">+</span>
+      </button>
+      <div class="body"><div class="body-in">
+        <p>This is the lane nobody else can copy, because it needs an actual body of work — and you have one.</p>
+        <ul>
+          <li>A campaign you ran, the number it moved, and what you'd do differently</li>
+          <li>The PR pitch that landed &mdash; and the four that got ignored</li>
+          <li>The metric everyone reported vs. the metric that actually mattered</li>
+          <li>What ISB is teaching you that contradicts what you saw on the job</li>
+          <li>Inside a brand like Cars24: how decisions really get made</li>
+          <li>The launch that underdelivered, and your honest post-mortem</li>
+        </ul>
+        <p style="margin-bottom:14px">It's screenshots, documents and numbers. There is nothing to perform.</p>
+        <span class="judge">JUDGED ON: COMMENTS, PROFILE VISITS &amp; WHO FOLLOWS</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee pink rev"><div class="track">
+  <span>YOUR WORK <b class="dot">✦</b> MY SCRIPTS <b class="dot">✦</b> MY EDIT <b class="dot">✦</b> MY DESIGN <b class="dot">✦</b> MY TRENDS <b class="dot">✦</b> MY CAPTIONS <b class="dot">✦</b> YOUR NAME ON ALL OF IT <b class="dot">✦</b> </span>
+  <span>YOUR WORK <b class="dot">✦</b> MY SCRIPTS <b class="dot">✦</b> MY EDIT <b class="dot">✦</b> MY DESIGN <b class="dot">✦</b> MY TRENDS <b class="dot">✦</b> MY CAPTIONS <b class="dot">✦</b> YOUR NAME ON ALL OF IT <b class="dot">✦</b> </span>
+</div></div>
+
+<!-- ═══════════ 04 NEVER ═══════════ -->
+<section class="s-violet">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">04 — THE PART THAT MATTERS TO YOU</span>
+      <h2>WHAT YOU ARE<br>NEVER ASKED TO DO.</h2>
+      <p class="lede">This is the part I'd actually read twice. Everything below is something you will <b>never</b> be asked for — and if any of it turns out to be untrue once we start, you can walk with 30 days' notice and no argument from me.</p>
+    </div>
+    <div class="nevers rise">
+      <div class="never"><span class="x">✕</span><span><span class="t">Be pushed in front of a camera</span><span class="s">You've done it before and you can again — but only when you choose to. Never on my say-so.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Perform, or be "on"</span><span class="s">No presenting, no energy you have to fake, no takes until it's right.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Memorise a script</span><span class="s">There are no lines to learn.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Write a caption</span><span class="s">Or a hook, or a hashtag. Mine.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Edit anything</span><span class="s">No apps to learn, no timeline to touch.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Design anything</span><span class="s">Carousels are built and exported for you.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Hunt for a trend</span><span class="s">It arrives in your chat every Monday.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Decide when to post</span><span class="s">Scheduling is handled.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Clear your DMs</span><span class="s">Triaged. Anything personal goes straight to you, untouched.</span></span></div>
+      <div class="never"><span class="x">✕</span><span><span class="t">Post something you don't like</span><span class="s">Nothing goes live without your yes.</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 05 YOUR WEEK ═══════════ -->
+<section class="s-lime">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">05 — YOUR ENTIRE WEEK</span>
+      <h2>SIXTY MINUTES.<br>THAT'S THE WHOLE ASK.</h2>
+      <p class="lede">Notice how little of this row is yours.</p>
+    </div>
+    <div class="week rise">
+      <div class="wstep her">
+        <div class="when">ONCE A WEEK · 60 MIN</div>
+        <h3>We talk</h3>
+        <p>One hour <span data-cfg="sessionMode">on a call</span>, on whichever day suits you — you pick it once and we keep it. You tell me your week: classes, the club, campaigns, what worked, what annoyed you. I take it all down.</p>
+        <div class="who">YOU · 60 MIN</div>
+      </div>
+      <div class="wstep">
+        <div class="when">NEXT 2 DAYS</div>
+        <h3>I build</h3>
+        <p>Scripts, carousel design, trend and audio picked, shot list prepped, captions written. Nothing needs you.</p>
+        <div class="who">ME · 0 MIN FROM YOU</div>
+      </div>
+      <div class="wstep her">
+        <div class="when">MIDWEEK · ~10 MIN</div>
+        <h3>You send &amp; approve</h3>
+        <p>A few raw phone clips of whatever's happening around you, and a thumbs-up on what I've made. That's it.</p>
+        <div class="who">YOU · ~10 MIN</div>
+      </div>
+      <div class="wstep">
+        <div class="when">REST OF WEEK</div>
+        <h3>I ship</h3>
+        <p>Edit, subtitle, cover, caption, hashtags, schedule, post, reply. You watch it go out.</p>
+        <div class="who">ME · 0 MIN FROM YOU</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 06 SPLIT ═══════════ -->
+<section class="s-cream">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">06 — WHO DOES WHAT</span>
+      <h2>THE SPLIT ISN'T<br>EVEN CLOSE.</h2>
+    </div>
+    <div class="split rise">
+      <div class="yours">
+        <h3>YOUR JOB</h3>
+        <div class="cnt">03<br>THINGS</div>
+        <ul>
+          <li>One hour with me, every week</li>
+          <li>Send raw clips when something happens</li>
+          <li>Say yes or no to what I've made</li>
+        </ul>
+      </div>
+      <div class="mine">
+        <h3 style="color:var(--lime)">MY JOB</h3>
+        <div class="cnt">EVERY<br>THING<br>ELSE</div>
+        <ul>
+          <li>Weekly trend research and audio selection</li>
+          <li>Every script, every hook, every caption</li>
+          <li>Carousel design, start to finish</li>
+          <li>All editing, subtitles, grading, covers</li>
+          <li>Turning your campaigns into receipts content</li>
+          <li>Hashtags and search keywords on every post</li>
+          <li>A content calendar you can see any time</li>
+          <li>Posting on schedule</li>
+          <li>Comments answered, DMs triaged</li>
+          <li>Monthly report and next month's plan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 07 WHY ME ═══════════ -->
+<section class="s-cyan">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">07 — WHY ME</span>
+      <h2>I ALREADY RUN<br>THIS SYSTEM.</h2>
+      <p class="lede">Not theory. This is the exact operating model I run every month, and you'd be getting it pointed at your account.</p>
+    </div>
+    <div class="hstats rise" style="margin-top:0;border-bottom:var(--edge)">
+      <div class="hstat"><div class="v"><span class="fill" data-cfg="proof1n">NUMBER</span></div><div class="k"><span class="fill" data-cfg="proof1l">WHAT IT MEASURES</span></div></div>
+      <div class="hstat"><div class="v"><span class="fill" data-cfg="proof2n">NUMBER</span></div><div class="k"><span class="fill" data-cfg="proof2l">WHAT IT MEASURES</span></div></div>
+      <div class="hstat"><div class="v"><span class="fill" data-cfg="proof3n">NUMBER</span></div><div class="k"><span class="fill" data-cfg="proof3l">WHAT IT MEASURES</span></div></div>
+    </div>
+    <div class="blk rise" style="max-width:62ch">
+      <p><span class="fill" data-cfg="proofPara">TWO OR THREE SENTENCES: WHAT YOU DO, WHERE, AND THE SYSTEM YOU RUN. THIS IS THE ONLY PLACE ON THE PAGE THAT ANSWERS "WHY SHOULD I TRUST THIS PERSON" — DON'T LEAVE IT BLANK.</span></p>
+      <p style="margin-bottom:12px"><b>Want to see the work?</b> Three accounts I make content for — go and scroll them:</p>
+      <div class="stickers" style="margin-top:0">
+        <a class="sticker cream rot-l" href="https://www.instagram.com/relatable.office/" target="_blank" rel="noopener" style="text-decoration:none">@relatable.office · 21.9K</a>
+        <a class="sticker cream rot-r" href="https://www.instagram.com/realkushdesai/" target="_blank" rel="noopener" style="text-decoration:none">@realkushdesai · 35K</a>
+        <a class="sticker cream rot-l2" href="https://www.instagram.com/themaskwithabhiveer/" target="_blank" rel="noopener" style="text-decoration:none">@themaskwithabhiveer · 4.6K</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 08 REFERENCES ═══════════ -->
+<section class="s-cream">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">08 — THE LOOK WE'RE BUILDING TOWARD</span>
+      <h2>THE EXACT<br>REFERENCES.</h2>
+      <p class="lede">Not a mood board. Real posts with real numbers, so there's no guessing about what I mean. Every one of these is clickable.</p>
+    </div>
+
+    <div class="card lime rise" style="margin-bottom:var(--gut)">
+      <div class="n">WHY THIS SET, SPECIFICALLY</div>
+      <h3>The smallest account here beat the biggest one by 80×</h3>
+      <p style="margin-top:8px">@zenushkascut has <b>13K followers and twelve posts</b> — and the reel below did <b>31,448 likes</b>, roughly 2.4× her entire following. @mylenesmind has 538K followers and their reel did 14,245, about 0.03×. Same platform, same week.<br><br><b>Your ceiling isn't set by your follower count. It's set by how clearly people know what you're for.</b> That's the whole reason this proposal exists.</p>
+    </div>
+
+    <div class="refhead rise">CAROUSELS — THE AUTHORITY LANE</div>
+    <div class="igrid rise">
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DaZ-GFQCU8i/embed/" loading="lazy" scrolling="no" title="Reference carousel by zenushkascut"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DaZ-GFQCU8i/" target="_blank" rel="noopener">@zenushkascut</a> · 13K followers</b>"Lifemaxxing concepts I live by" — with a credential line underneath: 20y/o building a tech marketing startup. The closest thing to you that exists.</div>
+      </div>
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DZ9cWdeAX-7/embed/" loading="lazy" scrolling="no" title="Reference carousel by raghvirawatt"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DZ9cWdeAX-7/" target="_blank" rel="noopener">@raghvirawatt</a> · 9,026 likes</b>"Quotes I am gradually starting to live by." Personal inventory, not advice. Own photos as backgrounds.</div>
+      </div>
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DbPt9JBk_A4/embed/" loading="lazy" scrolling="no" title="Reference carousel by tarinily"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DbPt9JBk_A4/" target="_blank" rel="noopener">@tarinily</a> · 19,768 likes</b>"Sidequests I completed lately." Life updates framed like a group chat. Best raw reach of the set.</div>
+      </div>
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DZ6yW1jAazb/embed/" loading="lazy" scrolling="no" title="Reference carousel by raghvirawatt"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DZ6yW1jAazb/" target="_blank" rel="noopener">@raghvirawatt</a> · 8,629 likes</b>POV framing, hands only, no face. Proof that the format doesn't need you in it.</div>
+      </div>
+    </div>
+
+    <div class="refhead rise">WEEK-IN-A-NUTSHELL — THE REACH LANE</div>
+    <div class="igrid rise">
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DYKFNTnpbtk/embed/" loading="lazy" scrolling="no" title="Reference vlog by zenushkascut"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DYKFNTnpbtk/" target="_blank" rel="noopener">@zenushkascut</a> · 31,448 likes</b>2.4× her follower count, off an account with twelve posts. Episodic and numbered, so people come back.</div>
+      </div>
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DWAdSu6DGzc/embed/" loading="lazy" scrolling="no" title="Reference vlog by np__xt"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DWAdSu6DGzc/" target="_blank" rel="noopener">@np__xt</a> · 5,835 likes</b>No face at all. Pure b-roll, warm grade, text on screen. This is the template for you.</div>
+      </div>
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DZKlAVrhd0K/embed/" loading="lazy" scrolling="no" title="Reference vlog by tarinily"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DZKlAVrhd0K/" target="_blank" rel="noopener">@tarinily</a> · 12,815 likes</b>One tiny moment, half a face, text carries it. No performance required.</div>
+      </div>
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DUa-hf4Dei8/embed/" loading="lazy" scrolling="no" title="Reference vlog by mylenesmind"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DUa-hf4Dei8/" target="_blank" rel="noopener">@mylenesmind</a> · 14,245 likes</b>Hand over the lens as the opener. Playful, low-fi, zero polish.</div>
+      </div>
+      <div class="igcard">
+        <iframe src="https://www.instagram.com/p/DZI0hRnT8wH/embed/" loading="lazy" scrolling="no" title="Reference vlog by geetika__1203"></iframe>
+        <div class="cap"><b><a href="https://www.instagram.com/p/DZI0hRnT8wH/" target="_blank" rel="noopener">@geetika__1203</a></b>"Work day" — heavily keyworded so it gets found in search, not just served in feed.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 09 MONTH ONE ═══════════ -->
+<section class="s-cyan">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">09 — IF WE START THIS MONTH</span>
+      <h2>MONTH ONE,<br>WEEK BY WEEK.</h2>
+      <p class="lede">Starting the week you say yes.</p>
+    </div>
+    <ul class="tl rise">
+      <li><span class="w">WEEK 1</span><span class="t">Our first hour. I audit the account, lock the three lanes, build your carousel visual system, rewrite your bio and highlights, and set up the calendar. First carousel goes out.</span></li>
+      <li><span class="w">WEEK 2</span><span class="t">First trend reel and first receipts post go live. We find out fast what your audience does when the content has something behind it.</span></li>
+      <li><span class="w">WEEK 3</span><span class="t">Full rhythm running — one from each lane. I start reading numbers and adjusting hooks.</span></li>
+      <li><span class="w">WEEK 4</span><span class="t">Twelfth piece out. You get your first monthly report: what performed, what I'm killing, what we double down on.</span></li>
+      <li><span class="w">MONTH 2+</span><span class="t">Same rhythm, sharper inputs. Every month's plan is built from last month's numbers instead of guesses.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════ 10 PRICE ═══════════ -->
+<section class="s-ink" id="price">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">10 — THE NUMBER</span>
+      <h2>WHAT IT COSTS.</h2>
+    </div>
+    <div class="pricebox rise">
+      <div class="pricetop">
+        <div><div class="fig">₹20,000<span class="per">PER MONTH · ALL 12 PIECES · FULL ACCOUNT</span></div></div>
+        <div class="plus rot-r">
+          <div class="l1">+ 10%</div>
+          <div class="l2">of any <b>new</b> brand deal signed while I'm running the account. Your existing Red Bull deal is excluded — I had nothing to do with it.</div>
+        </div>
+      </div>
+      <div class="incl">
+        <div>
+          <div class="h">INCLUDED — EVERY MONTH</div>
+          <ul>
+            <li>12 pieces across the 3 lanes</li>
+            <li>All trend research &amp; audio</li>
+            <li>All scripting &amp; captions</li>
+            <li>All editing &amp; carousel design</li>
+            <li>Posting, comments, DM triage</li>
+            <li>Monthly report + next month's plan</li>
+          </ul>
+        </div>
+        <div>
+          <div class="h">INCLUDED — ONCE, AT KICKOFF</div>
+          <ul>
+            <li>Positioning &amp; three-lane setup</li>
+            <li>Carousel visual system</li>
+            <li>Bio &amp; highlights rebuild</li>
+            <li>Reusable format library</li>
+            <li>Media kit &amp; rate card</li>
+            <li>90-day content roadmap</li>
+          </ul>
+        </div>
+        <div>
+          <div class="h">NOT INCLUDED</div>
+          <ul>
+            <li>Paid ad spend</li>
+            <li>Professional shoots with crew</li>
+            <li>Giveaway or prize costs</li>
+            <li>Travel outside <span class="fill" data-cfg="city">CITY</span></li>
+            <li>Props or paid stock</li>
+          </ul>
+        </div>
+      </div>
+      <div class="terms">
+        Billed monthly, <span class="fill" data-cfg="paymentWhen">IN ADVANCE OR ARREARS?</span> · Paid by <span class="fill" data-cfg="paymentHow">UPI / BANK TRANSFER / OTHER</span><br>
+        No lock-in · 30 days' notice to stop, either side · Everything we make is yours to keep
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 11 GUARANTEES ═══════════ -->
+<section class="s-lime">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">11 — MY RISK, NOT YOURS</span>
+      <h2>TWO GUARANTEES.</h2>
+      <p class="lede">Both in writing. Both mine to lose.</p>
+    </div>
+    <div class="grid g2 rise">
+      <div class="gtee">
+        <div class="num">01</div>
+        <h3>TWELVE, OR IT'S FREE</h3>
+        <p>Twelve pieces go out every month. If you get eleven, that month costs you nothing. No proportional refund, no argument — the whole month is free.</p>
+      </div>
+      <div class="gtee">
+        <div class="num">02</div>
+        <h3>THE BEST 90 DAYS</h3>
+        <p>Give me your hour each week and your clips, and if 90 days in we haven't beaten the best 90 days your account has ever had, I keep working <b>free</b> until we do.</p>
+        <p style="margin-top:14px;font-size:.9rem;opacity:.85">In our first hour we open your Instagram insights together, screenshot your best-ever 90 days, and write that number down. <b>That number is the bar</b> — agreed by both of us on day one, so there's nothing to argue about on day ninety.</p>
+      </div>
+    </div>
+    <p class="lede rise blk" style="max-width:60ch">What I'm <b>not</b> going to promise you is a follower number. Anyone who does is guessing — nobody controls the algorithm. What I'll commit to is the input, in writing, every month.</p>
+  </div>
+</section>
+
+<!-- ═══════════ 12 WHAT TO EXPECT ═══════════ -->
+<section class="s-cream">
+  <div class="wrap narrow">
+    <div class="sechead rise">
+      <span class="tag">12 — SO YOU'RE NOT SURPRISED LATER</span>
+      <h2>WHAT TO HONESTLY<br>EXPECT.</h2>
+      <p class="lede">I'd rather tell you this now than have you find out in week three and think it isn't working.</p>
+    </div>
+    <div class="grid g2 rise">
+      <div class="card">
+        <div class="n">MONTHS 1–3</div>
+        <h3>The carousels will get fewer likes than your reels</h3>
+        <p>Your audience followed you for one reason and we're adding another. That takes time. Authority content is measured in saves and DMs, not likes — and early on the numbers will look worse than what you're used to. That's expected, not failure.</p>
+      </div>
+      <div class="card">
+        <div class="n">THE REAL TARGET</div>
+        <h3>A smaller group who take you seriously</h3>
+        <p>Inside 80,000 followers we might build three thousand people who see you as a marketer. Those three thousand are the ones who turn into internships, referrals, founder DMs and better brand rates. That's the group we're optimising for.</p>
+      </div>
+      <div class="card">
+        <div class="n">CONSISTENCY</div>
+        <h3>Exam weeks won't kill the feed</h3>
+        <p>Tell me a hard week is coming and I batch ahead so nothing goes quiet while you're buried. Staying consistent is my problem, not yours.</p>
+      </div>
+      <div class="card">
+        <div class="n">YOUR VOICE</div>
+        <h3>It has to still sound like you</h3>
+        <p>Everything is written from what you actually said in our weekly hour. If a piece ever sounds like someone else wrote it, kill it — that's a miss on my side and I'll redo it free.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 13 THE DETAILS ═══════════ -->
+<section class="s-ink">
+  <div class="wrap">
+    <div class="sechead rise">
+      <span class="tag">13 — THE BORING BUT IMPORTANT PART</span>
+      <h2>THE DETAILS.</h2>
+      <p class="lede">The questions you'd have to ask me otherwise.</p>
+    </div>
+    <dl class="dl rise">
+      <div class="row"><dt>Account access</dt><dd>I'd ask for delegated access through Meta Business Suite — you add me as a person with posting and messaging permissions, and you can remove me in two taps at any time. <b>I never need your password and I'd rather not have it.</b> If you'd prefer, you can keep posting yourself and I hand you finished files instead.</dd></div>
+      <div class="row"><dt>Your DMs</dt><dd>I only handle comments and business enquiries. Anything personal I don't open and don't reply to — it stays unread and goes to you. I never message anyone as you in a personal conversation.</dd></div>
+      <div class="row"><dt>Approvals</dt><dd>Everything goes to you on <span class="fill" data-cfg="approvalCh">WHATSAPP / DRIVE / NOTION?</span> before it's live. No reply within <span class="fill" data-cfg="approvalSLA">HOW LONG?</span> and I'll follow up rather than post it.</dd></div>
+      <div class="row"><dt>Revisions</dt><dd>Two rounds on anything, included. If a piece genuinely misses the mark, I redo it from scratch at no cost.</dd></div>
+      <div class="row"><dt>Who's doing the work</dt><dd><span class="fill" data-cfg="team">JUST YOU, OR A TEAM? NAME ANYONE ELSE INVOLVED</span></dd></div>
+      <div class="row"><dt>Ownership</dt><dd>Yours. Every raw clip, every project file, every carousel source, the format library and the roadmap. If we stop working together you keep all of it and it stays usable.</dd></div>
+      <div class="row"><dt>Confidentiality</dt><dd>Nothing you tell me in our weekly hour gets published without your yes. Your numbers, your rates and anything about your club stay private unless you want them used.</dd></div>
+      <div class="row"><dt>Brand deals</dt><dd>The 10% applies only to <b>new</b> deals signed while I'm running the account, on the fee actually received. Red Bull is excluded. I'll never commit you to anything — every deal is your yes or no.</dd></div>
+      <div class="row"><dt>Stopping</dt><dd>30 days' written notice, either side, any month. No cancellation fee, no minimum term, no reason needed.</dd></div>
+      <div class="row" data-hide-if="validUntil"><dt>This offer is valid until</dt><dd><span data-cfg="validUntil"></span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ═══════════ 14 FAQ ═══════════ -->
+<section class="s-cream">
+  <div class="wrap narrow">
+    <div class="sechead rise">
+      <span class="tag">14 — WHAT YOU'RE PROBABLY THINKING</span>
+      <h2>THE HONEST<br>ANSWERS.</h2>
+    </div>
+    <div class="rise">
+      <details open><summary><span class="q">I don't want to be on camera much. Does that break this?</span><span class="pm">+</span></summary>
+        <p>No, it's the reason the plan is shaped like this. Of your twelve monthly pieces, <b>eight need no camera at all</b> — four carousels are writing and design, four receipts posts are screenshots, documents and numbers. The four reach reels are text on screen with music, and one of the references I've shown you has no face in it whatsoever. You've been on camera before so I know you can when you want to — the point is that it's always your call, week by week, and never something I need from you to hit twelve.</p></details>
+      <details><summary><span class="q">Will people notice someone else is running my account?</span><span class="pm">+</span></summary>
+        <p>Not if it's done properly. Everything gets written from what you actually said to me that week, in your words, and nothing publishes without you reading it first. You're the filter on every single piece. If a caption ever sounds like a stranger wrote it, that's a miss on my side and I'll rewrite it.</p></details>
+      <details><summary><span class="q">What if a week gets buried — exams, club, life?</span><span class="pm">+</span></summary>
+        <p>We batch. One good hour can cover two weeks if I know it's coming. Tell me in advance and I build a buffer so the feed never goes quiet while you're busy.</p></details>
+      <details><summary><span class="q">Why should I pay for this when I'm already growing?</span><span class="pm">+</span></summary>
+        <p>Because followers and reputation are different things. Right now you have a large audience and no position — nobody could tell you in one sentence what you're known for. The 10% on brand deals is there for exactly this reason: I only earn more if the account starts earning you more. You're not funding an experiment on your own.</p></details>
+      <details><summary><span class="q">How fast will the numbers move?</span><span class="pm">+</span></summary>
+        <p>I'm not going to give you a figure, because anyone who does is making it up. What I'll commit to is twelve pieces a month, consistently, informed by what's actually performing — plus the Best 90 Days guarantee, which puts my time on the line rather than your money.</p></details>
+      <details><summary><span class="q">What happens to everything if we stop?</span><span class="pm">+</span></summary>
+        <p>You keep all of it. Files, templates, format library, roadmap, media kit. 30 days' notice, no fee, no reason needed. You're not locked into anything and you're not renting a dependency.</p></details>
+      <details><summary><span class="q">Do I have to give you my Instagram password?</span><span class="pm">+</span></summary>
+        <p>No — and I'd rather you didn't. Delegated access through Meta Business Suite lets me post and handle messages without ever seeing your password, and you can revoke it instantly. If you're still not comfortable, I'll hand you finished files and you post them yourself. That's a completely fine way to work.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 15 CLOSE ═══════════ -->
+<section class="s-lime">
+  <div class="wrap narrow">
+    <div class="sechead rise" style="text-align:center">
+      <h2>LET'S START.</h2>
+      <p class="lede" style="margin:16px auto 0">One decision left: which hour of your week is mine.</p>
+    </div>
+
+    <div class="card rise" style="background:var(--cream)">
+      <div class="n">WHAT HAPPENS WHEN YOU SAY YES</div>
+      <ol class="nextsteps">
+        <li>You reply and tell me the weekday and time that works for your standing hour.</li>
+        <li>I send a one-page agreement covering exactly what's on this page — nothing new, nothing hidden.</li>
+        <li>You add me on Meta Business Suite, or tell me you'd rather post things yourself.</li>
+        <li>We do hour one, and your first carousel is live inside a week.</li>
+      </ol>
+    </div>
+
+    <div class="ctarow rise" style="justify-content:center">
+      <a class="cta" href="#" data-mailto="in">I'M IN →</a>
+      <a class="cta2" href="#" data-mailto="ask">Ask me something first</a>
+    </div>
+
+    <div class="contact rise">
+      <div><div class="h">FROM</div><div class="v"><span class="fill" data-cfg="senderName">YOUR FULL NAME</span><br><span class="fill" data-cfg="senderRole">YOUR ROLE / ONE-LINE CREDIBILITY</span></div></div>
+      <div><div class="h">EMAIL</div><div class="v"><span class="fill" data-cfg="email">EMAIL SHE SHOULD REPLY TO</span></div></div>
+      <div><div class="h">WHATSAPP</div><div class="v"><span class="fill" data-cfg="whatsapp">NUMBER — OR DELETE THIS BOX</span></div></div>
+      <div><div class="h">INSTAGRAM</div><div class="v"><span class="fill" data-cfg="instagram">YOUR @HANDLE</span></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <div class="tag">PREPARED FOR KRISHA KAPUR · <a href="https://www.instagram.com/krisha.hehe/" target="_blank" rel="noopener">@krisha.hehe</a> · BY <span class="fill" data-cfg="senderName">YOUR NAME</span> · <span class="fill" data-cfg="proposalDate">MONTH YEAR</span></div>
+  <div class="tag" data-hide-if="validUntil" style="margin-top:8px;opacity:.6">TERMS ON THIS PAGE HELD UNTIL <span data-cfg="validUntil"></span></div>
+</div></footer>
+
+<script>
+// ═══ CONFIG → PAGE ═══════════════════════════════════════════════════
+// Fills every tagged blank, wires both CTA buttons, and shows a checklist
+// banner listing whatever is still empty.
+(function(){
+  var C = window.CONFIG || {};
+  var LABELS = {
+    senderName:"your name", senderRole:"your role / credibility line",
+    email:"your email (also powers both buttons)", whatsapp:"WhatsApp number",
+    instagram:"your Instagram handle", proposalDate:"proposal date",
+    ispName:"full name of ISP", city:"your city",
+    sessionMode:"in person or on a call", approvalCh:"where approvals happen",
+    approvalSLA:"approval turnaround", paymentWhen:"billed in advance or arrears",
+    paymentHow:"how she pays", team:"who's doing the work",
+    proof1n:"proof stat 1 — number", proof1l:"proof stat 1 — label",
+    proof2n:"proof stat 2 — number", proof2l:"proof stat 2 — label",
+    proof3n:"proof stat 3 — number", proof3l:"proof stat 3 — label",
+    proofPara:"why-me paragraph", proofLink:"link to your work"
+  };
+  var OPTIONAL = {whatsapp:1, proofLink:1};
+
+  // 1. fill every tagged blank
+  document.querySelectorAll('[data-cfg]').forEach(function(el){
+    var v = C[el.getAttribute('data-cfg')];
+    if(v && String(v).trim()){
+      el.textContent = String(v).trim();
+      el.classList.remove('fill');
+    }
+  });
+
+  // 2. hide optional blocks that were deliberately left empty
+  if(!C.whatsapp){
+    var w = document.querySelector('[data-cfg="whatsapp"]');
+    if(w && w.closest('.contact div')) w.closest('.contact div').remove();
+  }
+  document.querySelectorAll('[data-hide-if]').forEach(function(el){
+    var k = el.getAttribute('data-hide-if');
+    if(!(C[k] && String(C[k]).trim())) el.remove();
+  });
+
+  // 3. wire the CTA buttons off the same email — no second place to forget
+  var mail = (C.email||'').trim();
+  document.querySelectorAll('[data-mailto]').forEach(function(a){
+    if(!mail){ a.setAttribute('aria-disabled','true'); return; }
+    var kind = a.getAttribute('data-mailto');
+    a.href = kind === 'in'
+      ? 'mailto:'+mail+'?subject='+encodeURIComponent("Proposal — I'm in")
+        +'&body='+encodeURIComponent("Hi, I'm in. My weekly hour works best on: ")
+      : 'mailto:'+mail+'?subject='+encodeURIComponent('Question about the proposal');
+  });
+
+  // 4. checklist banner — deletes itself when nothing is outstanding
+  var missing = Object.keys(LABELS).filter(function(k){
+    return !(C[k] && String(C[k]).trim()) && !OPTIONAL[k];
+  });
+  var todo = document.getElementById('todo');
+  if(!todo) return;
+  if(!missing.length){ todo.remove(); return; }
+  todo.innerHTML = '<b>⚠ Not ready to send — '+missing.length+' blank'
+    +(missing.length>1?'s':'')+' left</b>Edit <code>CONFIG</code> at the top of '
+    +'index.html. Still empty: '
+    + missing.map(function(k){return LABELS[k];}).join(' · ')
+    + (mail ? '' : '<br><br>⚠ <b style="display:inline">Both CTA buttons are dead until you set <code>email</code>.</b>');
+})();
+
+// ---- lanes ----
+document.querySelectorAll('.lane').forEach(function(p){
+  var head=p.querySelector('.head'), body=p.querySelector('.body');
+  function set(open){p.dataset.open=open;body.style.maxHeight=open?body.scrollHeight+'px':'0px';}
+  set(p.dataset.open==='true');
+  head.addEventListener('click',function(){set(p.dataset.open!=='true');});
+  window.addEventListener('resize',function(){
+    if(p.dataset.open==='true')body.style.maxHeight=body.scrollHeight+'px';});
+});
+
+// ---- reveal ----
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rise').forEach(function(el,i){
+  el.style.transitionDelay=(i%3)*70+'ms';io.observe(el);});
+// safety net so the page can never sit blank
+setTimeout(function(){document.querySelectorAll('.rise:not(.in)').forEach(function(el){
+  if(el.getBoundingClientRect().top<innerHeight*1.5)el.classList.add('in');});},1200);
+addEventListener('load',function(){setTimeout(function(){
+  if(!document.querySelector('.rise.in'))
+    document.querySelectorAll('.rise').forEach(function(el){el.classList.add('in');});},2000);});
+
+// ---- counter ----
+(function(){
+  var el=document.getElementById('cnt');if(!el)return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var done=false;
+  new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting||done)return;done=true;
+    var t0=performance.now();
+    function step(now){
+      var p=Math.min((now-t0)/1300,1),eased=1-Math.pow(1-p,3);
+      el.textContent=(79.9*eased).toFixed(1)+'K';
+      if(p<1)requestAnimationFrame(step);
+    }requestAnimationFrame(step);
+  });},{threshold:.4}).observe(el);
+})();
+</script>
+</body>
+</html>
